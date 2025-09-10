@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zapatos Deportivos - Catálogo</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Menú de navegación -->
+        <header class="header">
+            <div class="nav-mobile">
+                <div class="logo">
+                    <i class="fas fa-shoe-prints"></i>
+                    <span>Zapatos Pro</span>
+                </div>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+            <nav class="nav-desktop">
+                <div class="logo">
+                    <i class="fas fa-shoe-prints"></i>
+                    <span>Zapatos Pro</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="#">Catálogo</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+                <div class="social-footer">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <p>Todos los derechos reservados</p>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Sección de filtros de búsqueda -->
+        <section class="filters">
+            <div class="filter-content">
+                <div class="price-filter">
+                    <input type="text" placeholder="Precio" class="price-input">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="sort-filter">
+                    <span>Ordenar Por:</span>
+                    <select class="sort-select">
+                        <option value="precio">Precio</option>
+                        <option value="nombre">Nombre</option>
+                        <option value="popularidad">Popularidad</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Principal -->
+        <main class="main-content">
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300&h=200&fit=crop" alt="Zapatos Deportivos" class="product-image">
+                    <h3 class="product-name">Model: Deportivos</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=300&h=200&fit=crop" alt="Zapatos Clásicos" class="product-image">
+                    <h3 class="product-name">Model: Clásicos</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=200&fit=crop" alt="Zapatos Running" class="product-image">
+                    <h3 class="product-name">Model: Running</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=300&h=200&fit=crop" alt="Zapatos Casual" class="product-image">
+                    <h3 class="product-name">Model: Casual</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300&h=200&fit=crop" alt="Zapatos Urbanos" class="product-image">
+                    <h3 class="product-name">Model: Urbanos</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=300&h=200&fit=crop" alt="Zapatos Premium" class="product-image">
+                    <h3 class="product-name">Model: Premium</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=300&h=200&fit=crop" alt="Zapatos Deportivos" class="product-image">
+                    <h3 class="product-name">Model: Deportivos</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=300&h=200&fit=crop" alt="Zapatos Clásicos" class="product-image">
+                    <h3 class="product-name">Model: Clásicos</h3>
+                    <button class="btn-ver-mas">Ver más</button>
+                </div>
+            </div>
+            
+            <!-- Paginación -->
+            <div class="pagination">
+                <button class="page-btn"><i class="fas fa-angle-double-left"></i></button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn"><i class="fas fa-angle-double-right"></i></button>
+            </div>
+        </main>
+
+        <!-- Pie de página -->
+        <footer class="footer">
+            <div class="social-icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+            <p>Todos los derechos reservados</p>
+        </footer>
+    </div>
+</body>
+</html>
